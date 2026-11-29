@@ -1,6 +1,6 @@
 # Estado del Sistema — Historial Completo
 
-_Actualizado: 28/11/2026_
+_Actualizado: 29/11/2026_
 
 ## Leyenda
 
@@ -19,12 +19,12 @@ _Actualizado: 28/11/2026_
 
 | Métrica | Valor |
 |---------|-------|
-| Período | 06/06/2024 → 28/11/2026 |
-| Días totales | 906 |
-| 🟢 Días OK | 636 (70%) |
+| Período | 06/06/2024 → 29/11/2026 |
+| Días totales | 907 |
+| 🟢 Días OK | 637 (70%) |
 | 🟡 Días parciales | 261 (28%) |
 | 🔴 Días sin datos | 0 (0%) |
-| Total ejecuciones | 18,312 |
+| Total ejecuciones | 18,336 |
 
 ---
 
@@ -61,7 +61,8 @@ _Actualizado: 28/11/2026_
 | 25 | 🟢 | 🟢 `24/24` | 🟢 `10 canales` `20.8°C` | 💧 | 💧 |
 | 26 | 🟡 | 🟢 `24/24` | 🟡 `9 canales` `21.0°C` | 💧 | 💧 |
 | 27 | 🟢 | 🟢 `24/24` | 🟢 `10 canales` `20.1°C` | 💧 | 💧 |
-| 28 | 🟡 | 🟡 `15/15` | 🟡 `9 canales` `15.2°C` | — | — |
+| 28 | 🟢 | 🟢 `24/24` | 🟢 `10 canales` `20.1°C` | 💧 | 💧 |
+| 29 | 🟡 | 🟡 `15/15` | 🟡 `8 canales` `17.3°C` | — | — |
 
 ### Octubre 2026
 
