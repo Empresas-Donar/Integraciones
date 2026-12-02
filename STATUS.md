@@ -1,6 +1,6 @@
 # Estado del Sistema — Historial Completo
 
-_Actualizado: 30/11/2026_
+_Actualizado: 02/12/2026_
 
 ## Leyenda
 
@@ -19,16 +19,23 @@ _Actualizado: 30/11/2026_
 
 | Métrica | Valor |
 |---------|-------|
-| Período | 06/06/2024 → 30/11/2026 |
-| Días totales | 908 |
+| Período | 06/06/2024 → 02/12/2026 |
+| Días totales | 910 |
 | 🟢 Días OK | 637 (70%) |
-| 🟡 Días parciales | 262 (28%) |
+| 🟡 Días parciales | 264 (29%) |
 | 🔴 Días sin datos | 0 (0%) |
-| Total ejecuciones | 18,363 |
+| Total ejecuciones | 18,394 |
 
 ---
 
 ## Calendario por mes
+
+### Diciembre 2026
+
+| Día | Sistema | Wiseconn | Ubibot | Riego Zuñiga | Riego Isla Maipo |
+|-----|---------|----------|--------|--------------|-----------------|
+| 01 | 🟡 | 🟡 `24/24` | 🟡 `7 canales` `20.2°C` | — | — |
+| 02 | 🟡 | 🟡 `1/1` | 🔴 `0 canales` | — | — |
 
 ### Noviembre 2026
 
@@ -63,7 +70,7 @@ _Actualizado: 30/11/2026_
 | 27 | 🟢 | 🟢 `24/24` | 🟢 `10 canales` `20.1°C` | 💧 | 💧 |
 | 28 | 🟢 | 🟢 `24/24` | 🟢 `10 canales` `20.1°C` | 💧 | 💧 |
 | 29 | 🟡 | 🟢 `24/24` | 🟡 `9 canales` `20.9°C` | 💧 | 💧 |
-| 30 | 🟡 | 🟡 `18/18` | 🟡 `8 canales` `18.3°C` | — | — |
+| 30 | 🟡 | 🟢 `24/24` | 🟡 `8 canales` `21.0°C` | 💧 | 💧 |
 
 ### Octubre 2026
 
