@@ -24,7 +24,7 @@ _Actualizado: 16/12/2026_
 | 🟢 Días OK | 638 (69%) |
 | 🟡 Días parciales | 277 (29%) |
 | 🔴 Días sin datos | 0 (0%) |
-| Total ejecuciones | 18,731 |
+| Total ejecuciones | 18,746 |
 
 ---
 
@@ -48,8 +48,8 @@ _Actualizado: 16/12/2026_
 | 12 | 🟢 | 🟢 `24/24` | 🟢 `10 canales` `16.4°C` | — | — |
 | 13 | 🟡 | 🟡 `24/24` | 🟡 `9 canales` `16.3°C` | — | — |
 | 14 | 🟡 | 🟡 `24/24` | 🟡 `9 canales` `17.9°C` | 💧 | 💧 |
-| 15 | 🟡 | 🟡 `24/24` | 🟡 `9 canales` `19.7°C` | — | — |
-| 16 | 🟡 | 🟡 `2/2` | 🔴 `0 canales` | — | — |
+| 15 | 🟡 | 🟡 `24/24` | 🟡 `9 canales` `19.5°C` | 💧 | 💧 |
+| 16 | 🟡 | 🟡 `17/17` | 🟡 `8 canales` `16.9°C` | — | — |
 
 ### Noviembre 2026
 
