@@ -1,6 +1,6 @@
 # Estado del Sistema — Historial Completo
 
-_Actualizado: 18/12/2026_
+_Actualizado: 19/12/2026_
 
 ## Leyenda
 
@@ -19,12 +19,12 @@ _Actualizado: 18/12/2026_
 
 | Métrica | Valor |
 |---------|-------|
-| Período | 06/06/2024 → 18/12/2026 |
-| Días totales | 926 |
+| Período | 06/06/2024 → 19/12/2026 |
+| Días totales | 927 |
 | 🟢 Días OK | 638 (68%) |
-| 🟡 Días parciales | 279 (30%) |
+| 🟡 Días parciales | 280 (30%) |
 | 🔴 Días sin datos | 0 (0%) |
-| Total ejecuciones | 18,789 |
+| Total ejecuciones | 18,813 |
 
 ---
 
@@ -48,10 +48,11 @@ _Actualizado: 18/12/2026_
 | 12 | 🟢 | 🟢 `24/24` | 🟢 `10 canales` `16.4°C` | — | — |
 | 13 | 🟡 | 🟡 `24/24` | 🟡 `9 canales` `16.3°C` | — | — |
 | 14 | 🟡 | 🟡 `24/24` | 🟡 `9 canales` `17.9°C` | 💧 | 💧 |
-| 15 | 🟡 | 🟡 `24/24` | 🟡 `9 canales` `19.5°C` | 💧 | 💧 |
-| 16 | 🟡 | 🟡 `24/24` | 🟡 `8 canales` `22.6°C` | 💧 | 💧 |
-| 17 | 🟡 | 🟡 `24/24` | 🟡 `8 canales` `19.4°C` | 💧 | 💧 |
-| 18 | 🟡 | 🟡 `12/12` | 🟡 `8 canales` `15.2°C` | — | — |
+| 15 | 🟡 | 🟡 `24/24` | 🟡 `9 canales` `19.6°C` | 💧 | 💧 |
+| 16 | 🟡 | 🟡 `24/24` | 🟡 `9 canales` `22.6°C` | 💧 | 💧 |
+| 17 | 🟡 | 🟡 `24/24` | 🟡 `9 canales` `19.4°C` | 💧 | 💧 |
+| 18 | 🟡 | 🟡 `24/24` | 🟡 `9 canales` `20.4°C` | 💧 | 💧 |
+| 19 | 🟡 | 🟡 `12/12` | 🟡 `9 canales` `13.8°C` | — | — |
 
 ### Noviembre 2026
 
