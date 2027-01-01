@@ -1,6 +1,6 @@
 # Estado del Sistema — Historial Completo
 
-_Actualizado: 31/12/2026_
+_Actualizado: 01/01/2027_
 
 ## Leyenda
 
@@ -19,16 +19,22 @@ _Actualizado: 31/12/2026_
 
 | Métrica | Valor |
 |---------|-------|
-| Período | 06/06/2024 → 31/12/2026 |
-| Días totales | 939 |
+| Período | 06/06/2024 → 01/01/2027 |
+| Días totales | 940 |
 | 🟢 Días OK | 638 (67%) |
-| 🟡 Días parciales | 292 (31%) |
+| 🟡 Días parciales | 293 (31%) |
 | 🔴 Días sin datos | 0 (0%) |
-| Total ejecuciones | 19,103 |
+| Total ejecuciones | 19,127 |
 
 ---
 
 ## Calendario por mes
+
+### Enero 2027
+
+| Día | Sistema | Wiseconn | Ubibot | Riego Zuñiga | Riego Isla Maipo |
+|-----|---------|----------|--------|--------------|-----------------|
+| 01 | 🟡 | 🟡 `14/14` | 🟢 `10 canales` `15.1°C` | — | — |
 
 ### Diciembre 2026
 
@@ -63,8 +69,8 @@ _Actualizado: 31/12/2026_
 | 27 | 🟡 | 🟡 `24/24` | 🟢 `10 canales` `21.6°C` | 💧 | 💧 |
 | 28 | 🟡 | 🟡 `24/24` | 🟢 `10 canales` `22.6°C` | 💧 | 💧 |
 | 29 | 🟡 | 🟡 `24/24` | 🟢 `10 canales` `21.9°C` | 💧 | 💧 |
-| 30 | 🟡 | 🟡 `24/24` | 🟢 `10 canales` `21.8°C` | 💧 | 💧 |
-| 31 | 🟡 | 🟡 `14/14` | 🟡 `9 canales` `14.2°C` | — | — |
+| 30 | 🟡 | 🟡 `24/24` | 🟢 `10 canales` `22.3°C` | 💧 | 💧 |
+| 31 | 🟡 | 🟡 `24/24` | 🟢 `10 canales` `23.4°C` | 💧 | 💧 |
 
 ### Noviembre 2026
 
