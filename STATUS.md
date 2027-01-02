@@ -1,6 +1,6 @@
 # Estado del Sistema — Historial Completo
 
-_Actualizado: 01/01/2027_
+_Actualizado: 02/01/2027_
 
 ## Leyenda
 
@@ -19,12 +19,12 @@ _Actualizado: 01/01/2027_
 
 | Métrica | Valor |
 |---------|-------|
-| Período | 06/06/2024 → 01/01/2027 |
-| Días totales | 940 |
+| Período | 06/06/2024 → 02/01/2027 |
+| Días totales | 941 |
 | 🟢 Días OK | 638 (67%) |
-| 🟡 Días parciales | 293 (31%) |
+| 🟡 Días parciales | 294 (31%) |
 | 🔴 Días sin datos | 0 (0%) |
-| Total ejecuciones | 19,127 |
+| Total ejecuciones | 19,150 |
 
 ---
 
@@ -34,7 +34,8 @@ _Actualizado: 01/01/2027_
 
 | Día | Sistema | Wiseconn | Ubibot | Riego Zuñiga | Riego Isla Maipo |
 |-----|---------|----------|--------|--------------|-----------------|
-| 01 | 🟡 | 🟡 `14/14` | 🟢 `10 canales` `15.1°C` | — | — |
+| 01 | 🟡 | 🟡 `24/24` | 🟢 `10 canales` `22.5°C` | 💧 | — |
+| 02 | 🟡 | 🟡 `13/13` | 🟡 `9 canales` `16.3°C` | — | — |
 
 ### Diciembre 2026
 
